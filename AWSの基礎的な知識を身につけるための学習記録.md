@@ -1,0 +1,2 @@
+- [AWS基礎知識のインプット](https://github.com/13Urks-hi/AWS_study/wiki/%E5%9F%BA%E7%A4%8E%E7%9F%A5%E8%AD%98%E3%81%BE%E3%81%A8%E3%82%81きそ知識)
+- [基礎知識アウトプットのためのUdemy模擬試験結果](https://github.com/13Urks-hi/AWS_study/wiki/Udemy%E6%A8%A1%E6%93%AC%E8%A9%A6%E9%A8%93%E8%A8%98%E9%8C%B2)
